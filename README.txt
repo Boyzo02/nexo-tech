@@ -1,0 +1,1 @@
+Abrir index.html en el navegador. Prototipo local sin servidor ni cobros reales. Para publicación piloto, subir los cuatro archivos web a un alojamiento estático. No habilitar ventas reales sin integrar pasarela, inventario persistente, políticas y logística. Los precios y existencias salvo el precio publicado del control son supuestos académicos.
